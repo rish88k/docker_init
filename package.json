@@ -1,0 +1,22 @@
+{
+  "name": "docker_compose1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc -b",
+    "start": "node dist/index.js",
+    "dev:docker": "npx prisma migrate dev && node dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@types/express": "^5.0.5",
+    "express": "^5.1.0",
+    "postgresql": "^0.0.1",
+    "prisma": "^6.19.0",
+    "typescript": "^5.9.3"
+  }
+}
